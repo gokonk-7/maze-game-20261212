@@ -8,6 +8,10 @@
 // (any genre, any library you vendor under game/, or none), put your 3 or 4 PNG or JPEG screenshots
 // in screenshots/ (the first by name is the cover) and run it.
 //
+// Canting — the batik labyrinth (this entry): a procedural maze of indigo wax walls stamped
+// with gold kawung motifs. Gather dye orbs, dodge ink guardians, ride the timed parang gates,
+// fill in the peta map as you explore, and reach the golden gapura EXIT. Timed and counted.
+//
 // Serve it locally with `node serve.ts`, then open http://localhost:8080.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
